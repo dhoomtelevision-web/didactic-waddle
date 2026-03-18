@@ -1,0 +1,4 @@
+VpnService.Builder builder = new VpnService.Builder();
+builder.addAddress("10.0.0.2", 24);
+builder.addRoute("0.0.0.0", 0);
+ParcelFileDescriptor vpnInterface = builder.establish();
